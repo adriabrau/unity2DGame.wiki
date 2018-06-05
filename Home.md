@@ -19,3 +19,6 @@ PC
 
 ### Developer:
 SillyKong
+
+## Members:
+Adrià Brau
