@@ -9,7 +9,7 @@
  * * ### Moai Maoi
 <a href="https://imgbb.com/"><img src="https://image.ibb.co/b03kco/totem.png" alt="totem" border="0"></a><br />
 
-* ## Scene
+* ## Environment
 
 In Pixel Art style, the map is completely designed and animated. The forest which is completely tileable horizontaly, is designed to support the movement of the camera because we want to make the feeling of dynamic inside the videogame.
 
