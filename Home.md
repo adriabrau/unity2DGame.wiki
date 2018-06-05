@@ -11,3 +11,11 @@ Monkey Adventures is a platform 2D videogame where 2 players fight in battles pl
 <a href="https://imgbb.com/"><img src="https://preview.ibb.co/iBDXq8/finalmap_adria_006.gif" alt="finalmap_adria_006" border="0"></a><br />
 
 ***
+## Genre:
+Combat, Action, Fantasy.
+
+### Platform:
+PC
+
+### Developer:
+SillyKong
