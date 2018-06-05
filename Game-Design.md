@@ -1,0 +1,4 @@
+## Gameplay Development
+
+Basicaly, the gameplay is easy, you have to try to defeat the rival with the habilities that the character gives to you.
+The unique variations of the gameplay depends only on the characters and the movement of the props in the environment.
